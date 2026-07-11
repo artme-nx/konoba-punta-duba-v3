@@ -1,0 +1,85 @@
+/* Design Tokens - Auto-generated */
+/* Do not edit directly - modify tokens.json instead */
+
+/* === PRIMITIVES === */
+:root {
+  --primitive-color-adria-700: #25545F;
+  --primitive-color-adria-800: #173D47;
+  --primitive-color-adria-900: #0D2B33;
+  --primitive-color-adria-950: #071C22;
+  --primitive-color-kamen-100: #F2E9D8;
+  --primitive-color-kamen-300: #DDC9A3;
+  --primitive-color-kamen-500: #A0906E;
+  --primitive-color-opeka-500: #C1592C;
+  --primitive-color-opeka-700: #8A3D1E;
+  --primitive-color-opeka-900: #3F1D0E;
+  --primitive-color-vino-500: #7C2333;
+  --primitive-font-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --primitive-font-sans: var(--font-manrope), system-ui, sans-serif;
+  --primitive-font-mono: var(--font-plex-mono), 'IBM Plex Mono', monospace;
+  --primitive-motion-duration-micro: 160ms;
+  --primitive-motion-duration-base: 320ms;
+  --primitive-motion-duration-reveal: 1.2s;
+  --primitive-motion-duration-tide: 2s;
+  --primitive-motion-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --primitive-motion-ease-tide: cubic-bezier(0.45, 0, 0.15, 1);
+  --primitive-tracking-display: -0.01em;
+  --primitive-tracking-label: 0.18em;
+}
+
+/* === SEMANTIC === */
+:root {
+  --background: #071C22;
+  --foreground: #F2E9D8;
+  --card: #0D2B33;
+  --card-foreground: #F2E9D8;
+  --popover: #0D2B33;
+  --popover-foreground: #F2E9D8;
+  --primary: #F2E9D8;
+  --primary-foreground: #071C22;
+  --secondary: #173D47;
+  --secondary-foreground: #F2E9D8;
+  --muted: #173D47;
+  --muted-foreground: #A0906E;
+  --accent: #25545F;
+  --accent-foreground: #F2E9D8;
+  --destructive: #8A3D1E;
+  --border: #25545F;
+  --input: #25545F;
+  --ring: #C1592C;
+  --radius: 0rem;
+  --terracotta: #C1592C;
+  --terracotta-dim: #3F1D0E;
+  --vino: #7C2333;
+  --surface-line: #25545F;
+  --type-display: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --type-body: var(--font-manrope), system-ui, sans-serif;
+  --type-label: var(--font-plex-mono), 'IBM Plex Mono', monospace;
+  --ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-tide: cubic-bezier(0.45, 0, 0.15, 1);
+  --duration-micro: 160ms;
+  --duration-base: 320ms;
+  --duration-reveal: 1.2s;
+  --tracking-display: -0.01em;
+  --tracking-label: 0.18em;
+}
+
+/* === COMPONENTS === */
+:root {
+  --hub-core-size: clamp(11rem, 26vw, 19rem);
+  --hub-ring-size: clamp(18rem, 46vw, 34rem);
+  --hub-title-size: clamp(1.6rem, 4vw, 2.6rem);
+  --hub-spoke-color: #25545F;
+  --hub-spoke-active: #C1592C;
+  --hub-glow: radial-gradient(circle at 50% 50%, rgba(193, 89, 44, 0.22), rgba(23, 61, 71, 0.35) 45%, transparent 72%);
+  --hub-vignette: radial-gradient(ellipse 90% 70% at 50% 50%, transparent 40%, #071C22 100%);
+  --node-size: 0.85rem;
+  --node-ring-width: 1px;
+  --node-active-color: #C1592C;
+  --button-primary-bg: #F2E9D8;
+  --button-primary-fg: #071C22;
+  --button-primary-hover-bg: #C1592C;
+  --button-primary-hover-fg: #F2E9D8;
+  --button-ghost-border: #25545F;
+  --button-ghost-hover-border: #A0906E;
+}
